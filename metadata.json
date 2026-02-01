@@ -1,0 +1,7 @@
+{
+  "name": "Tadarruj - تدرُّج",
+  "description": "A comprehensive Islamic learning and worship platform featuring AI-powered tutoring, interactive quizzes, progress tracking, and a serene visual environment for spiritual growth.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
